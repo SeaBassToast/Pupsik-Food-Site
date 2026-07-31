@@ -1,8 +1,10 @@
-const CACHE_NAME = 'pupsik-food-v1';
+const CACHE_NAME = 'pupsik-food-v2';
+// Paths are relative to the service worker's scope so they resolve correctly
+// when the site is served from a subpath (e.g. GitHub Pages project sites).
 const urlsToCache = [
-  '/',
-  '/index.html',
-  '/manifest.json'
+  './',
+  './index.html',
+  './manifest.json'
 ];
 
 // Install event - cache resources
